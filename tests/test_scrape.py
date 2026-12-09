@@ -7,7 +7,7 @@ def test_parse_event_urls_returns_absolute_unique_urls(fixture_text):
     urls = parse_event_urls(fixture_text("events_p1.html"), BASE)
     assert len(urls) == 10
     assert len(set(urls)) == 10
-    assert all(u.startswith("https://chn.tum.de/event/event/") for u in urls)
+    assert all(u.startswith("https://chn.tum.de/news-events/events/event-detail/event/") for u in urls)
     assert all("?" not in u for u in urls)
 
 
@@ -19,7 +19,7 @@ def test_parse_event_urls_freshers(fixture_text):
     urls = parse_event_urls(fixture_text("freshers_p1.html"), BASE)
     assert len(urls) == 9
     assert (
-        "https://chn.tum.de/event/event/europe-germany-and-heilbronn-a-historical-and-cultural-journey-of-discovery"
+        "https://chn.tum.de/news-events/events/event-detail/event/europe-germany-and-heilbronn-a-historical-and-cultural-journey-of-discovery"
         in urls
     )
 

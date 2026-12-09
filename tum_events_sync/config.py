@@ -9,11 +9,11 @@ class Feed:
 
 
 FEEDS = (
-    Feed("tum-events", "TUM CHN Events", "https://chn.tum.de/events"),
+    Feed("tum-events", "TUM CHN Events", "https://chn.tum.de/news-events/events"),
     Feed(
         "tum-events-for-freshers",
         "TUM CHN Events for Freshers",
-        "https://chn.tum.de/events/events-for-freshers",
+        "https://chn.tum.de/news-events/events/events-for-freshers",
     ),
 )
 

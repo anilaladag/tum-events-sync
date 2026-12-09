@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 
 from .config import MAX_PAGES
 
-EVENT_PATH = "/event/event/"
+EVENT_PATH = "/event-detail/event/"
 
 
 def page_url(list_url: str, page: int) -> str:
